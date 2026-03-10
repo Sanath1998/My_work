@@ -1,0 +1,2 @@
+Python is a good programming language
+Java is good for front end development
